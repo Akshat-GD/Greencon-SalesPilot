@@ -2,3 +2,10 @@ numpy
 pandas
 matplotlib
 seaborn
+faster-whisper
+requests
+python-dotenv
+soundfile
+scipy
+piper-tts
+pyodbc
