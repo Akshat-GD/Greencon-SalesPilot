@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# VS code settings
+.vscode/
+
+# Data files
+data/
+database/
+
+# AI Engine Models
+calling_agent/models/
+
+# Audio files
+test_audio/
+output_audio/
+
+# Local environemnt configuration
+.env
